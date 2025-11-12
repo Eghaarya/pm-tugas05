@@ -1,0 +1,65 @@
+[{
+        "nama": "Kaos Biru",
+        "harga": 35000,
+        "rating": 4.8,
+        "jumlah_rating": 2100,
+        "kategori": "Baju",
+        "gambar": "assets/images/kaos_biru.png"
+    },
+    {
+        "nama": "Kaos Hijau",
+        "harga": 34000,
+        "rating": 4.7,
+        "jumlah_rating": 1800,
+        "kategori": "Baju",
+        "gambar": "assets/images/kaos_hijau.png"
+    },
+    {
+        "nama": "Kaos Hitam",
+        "harga": 36000,
+        "rating": 4.9,
+        "jumlah_rating": 3200,
+        "kategori": "Baju",
+        "gambar": "assets/images/kaos_hitam.png"
+    },
+    {
+        "nama": "Kaos Merah",
+        "harga": 37000,
+        "rating": 4.8,
+        "jumlah_rating": 2500,
+        "kategori": "Baju",
+        "gambar": "assets/images/kaos_merah.png"
+    },
+    {
+        "nama": "Celana Cokelat",
+        "harga": 95000,
+        "rating": 4.6,
+        "jumlah_rating": 2700,
+        "kategori": "Celana",
+        "gambar": "assets/images/celana_cokelat.png"
+    },
+    {
+        "nama": "Celana Cream",
+        "harga": 98000,
+        "rating": 4.7,
+        "jumlah_rating": 3100,
+        "kategori": "Celana",
+        "gambar": "assets/images/celana_cream.png"
+    },
+    {
+        "nama": "Celana Hitam",
+        "harga": 100000,
+        "rating": 4.9,
+        "jumlah_rating": 4100,
+        "kategori": "Celana",
+        "gambar": "assets/images/celana_hitam.png"
+    },
+    {
+        "nama": "Rumah Kavling",
+        "harga": 250000000,
+        "rating": 4.5,
+        "jumlah_rating": 890,
+        "kategori": "Kavling",
+        "gambar": "assets/images/rumah_kavling.jpg"
+    }
+]
