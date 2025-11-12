@@ -1,6 +1,6 @@
 # Aplikasi Grid Produk Flutter
 
-Nama    : Egha Arya Affandi
+Nama    : Egha Arya Affandi  
 NIM     : 221080200077
 
 ## Preview Aplikasi
