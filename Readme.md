@@ -9,4 +9,4 @@ NIM     : 221080200077
 
 ## Dokumentasi UX
 
-[Download Evaluasi UX (PDF)](Soal-5-Evaluasi-UX-Desain/221080200077_Egha Arya Affandi.pdf)
+[Download Evaluasi UX (PDF)](Soal-5-Evaluasi-UX-Desain/221080200077_Egha%20Arya%20Affandi.pdf)
